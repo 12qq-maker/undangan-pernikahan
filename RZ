@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan - Sofi Rizki Santoso & Zahndut Fi Salma</title>
+    <!-- Tailwind CSS CDN untuk Styling Cepat & Modern -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts untuk Font Estetik -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        .font-serif-elegant { font-family: 'Great Vibes', cursive; }
+        .font-sans-clean { font-family: 'Inter', sans-serif; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="font-sans-clean bg-stone-50 text-stone-800 antialiased">
+
+    <!-- 1. HERO / COVER SECTION -->
+    <section class="relative min-h-screen flex flex-col items-center justify-center text-center bg-cover bg-center px-4" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200');">
+        <div class="text-white">
+            <p class="text-lg tracking-widest uppercase mb-4">The Wedding of</p>
+            <h1 class="font-serif-elegant text-6xl md:text-8xl my-4 text-amber-200">Nama Pria & Nama Wanita</h1>
+            <p class="text-md md:text-lg max-w-md mx-auto mt-6 px-4">Kami mengundang Anda untuk merayakan kebahagiaan kami pada hari pernikahan kami.</p>
+            <a href="#mempelai" class="inline-block mt-8 bg-amber-600 hover:bg-amber-700 text-white font-medium py-3 px-6 rounded-full transition duration-300 shadow-lg">
+                Buka Undangan
+            </a>
+        </div>
+    </section>
+
+    <!-- 2. MEMPELAI SECTION -->
+    <section id="mempelai" class="py-20 px-4 max-w-4xl mx-auto text-center">
+        <p class="italic text-stone-600 max-w-xl mx-auto mb-12">
+            "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya..." (QS. Ar-Rum: 21)
+        </p>
+        
+        <div class="grid md:grid-cols-2 gap-12 mt-8">
+            <!-- Pengantin Wanita -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100">
+                <h3 class="font-serif-elegant text-4xl text-amber-700 mb-2">Zahndut Fi Salma</h3>
+                <p class="text-sm text-stone-500 font-semibold mb-4">Putri Pertama dari:</p>
+                <p class="text-stone-700">Bapak [Andri]</p>
+                <p class="text-stone-700">& Ibu [Pani]</p>
+            </div>
+            <!-- Pengantin Pria -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100">
+                <h3 class="font-serif-elegant text-4xl text-amber-700 mb-2">Sofi Rizki Santoso</h3>
+                <p class="text-sm text-stone-500 font-semibold mb-4">Putra Kedua dari:</p>
+                <p class="text-stone-700">Bapak [Alm. Soli Astono]</p>
+                <p class="text-stone-700">& Ibu [Siti Munawaroh]</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ACARA SECTION -->
+    <section class="bg-stone-100 py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-serif-elegant text-5xl text-amber-800 mb-12">Agenda Acara</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Akad Nikah -->
+                <div class="bg-white p-8 rounded-2xl shadow-md">
+                    <h3 class="text-xl font-bold uppercase tracking-wider text-stone-700 mb-4">Akad Nikah</h3>
+                    <p class="text-amber-700 font-semibold mb-2">📅 Jumat, 18 September 2026</p>
+                    <p class="text-stone-600 mb-4">🕒 08.00 WIB - Selesai</p>
+                    <p class="text-stone-700 font-medium">KUA TEBET</p>
+                    <p class="text-stone-500 text-sm mt-1">Jl. Tebet Barat Dalam Raya No.6B, RT.13/RW.2, Tebet Bar., Kec. Tebet, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12810</p>
+                </div>
+                <!-- Resepsi -->
+                <div class="bg-white p-8 rounded-2xl shadow-md">
+                    <h3 class="text-xl font-bold uppercase tracking-wider text-stone-700 mb-4">Resepsi</h3>
+                    <p class="text-amber-700 font-semibold mb-2">📅 Jumat, 18 September 2026</p>
+                    <p class="text-stone-600 mb-4">🕒 15.00 - 21.00 WIB</p>
+                    <p class="text-stone-700 font-medium">Amanaia Satrio</p>
+                    <p class="text-stone-500 text-sm mt-1">Jl. Prof. DR. Satrio No.181, RT.1/RW.6, Karet Semanggi, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12930</p>
+                </div>
+            </div>
+
+            <!-- Tombol Navigasi Peta -->
+            <div class="mt-12">
+                <a href="https://maps.app.goo.gl/qB543yczwRxW9UnJ8" target="_blank" class="inline-flex items-center bg-stone-800 hover:bg-stone-900 text-white font-medium py-3 px-6 rounded-full transition duration-300">
+                    📍 Buka Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. RSVP & UCAPAN -->
+    <section class="py-20 px-4 max-w-2xl mx-auto">
+        <div class="bg-white p-8 md:p-12 rounded-2xl shadow-lg border border-stone-100 text-center">
+            <h2 class="font-serif-elegant text-5xl text-amber-800 mb-6">Konfirmasi Kehadiran</h2>
+            <p class="text-stone-600 mb-8 text-sm">Mohon isi formulir di bawah ini untuk memastikan kehadiran Anda.</p>
+            
+            <form class="space-y-4 text-left" onsubmit="event.preventDefault(); alert('Terima kasih atas konfirmasinya!');">
+                <div>
+                    <label class="block text-sm font-semibold text-stone-700 mb-1">Nama Lengkap</label>
+                    <input type="text" required class="w-full px-4 py-2 border border-stone-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-stone-700 mb-1">Konfirmasi Kehadiran</label>
+                    <select class="w-full px-4 py-2 border border-stone-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                        <option>Ya, Saya Akan Hadir</option>
+                        <option>Maaf, Saya Tidak Bisa Hadir</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-stone-700 mb-1">Pesan / Ucapan</label>
+                    <textarea rows="3" class="w-full px-4 py-2 border border-stone-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:outline-none" placeholder="Tulis doa restu Anda di sini..."></textarea>
+                </div>
+                <button type="submit" class="w-full bg-amber-700 hover:bg-amber-800 text-white font-semibold py-3 rounded-lg transition duration-300 shadow-md">
+                    Kirim Konfirmasi
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 5. FOOTER -->
+    <footer class="bg-stone-900 text-stone-400 py-12 text-center text-sm px-4">
+        <p class="font-serif-elegant text-3xl text-amber-200 mb-4">Sofi Rizki Santoso & Zahndut Fi Salma</p>
+        <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.</p>
+        <p class="mt-8 text-xs text-stone-600">&copy; 2026 Sofi Rizki Santoso & Zahndut Fi Salma. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
